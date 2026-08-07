@@ -1,105 +1,56 @@
-<div align="center">
 
-# 🚀 Tamil Job Portal
+<p align="center">
+  <img src="./assets/banner.png" alt="Tamil Job Portal Banner" width="100%">
+</p>
 
-### Connecting Talent with Opportunity
+<h1 align="center">Tamil Job Portal</h1>
 
-A modern full-stack job portal designed to connect **job seekers**, **recruiters**, and **administrators** through a simple, secure, and scalable hiring platform.
+<p align="center">
+Connecting students, recruiters, and opportunities across Tamil Nadu.
+</p>
 
-*Currently under active development.*
-
-</div>
-
----
-
-## 📌 About
-
-Tamil Job Portal is an open-source web application that aims to simplify the hiring process by providing a centralized platform where:
-
-- 👨‍🎓 Job seekers can create professional profiles and apply for jobs.
-- 🏢 Recruiters can post job opportunities and manage applicants.
-- 🛡️ Administrators can manage users and recruiters.
-- 📈 Organizations can streamline recruitment with an easy-to-use platform.
+<p align="center">
+  <a href="#"><img src="https://img.shields.io/badge/Status-Development-blue?style=flat-square"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=flat-square"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Database-PostgreSQL-336791?style=flat-square"></a>
+</p>
 
 ---
 
-## ✨ Planned Features
+## Overview
 
-### 👨‍💼 Job Seeker
+Tamil Job Portal is a modern hiring platform designed to make finding jobs and hiring talent simple, fast, and reliable.
 
-- User Registration & Login
-- Professional Profile
-- Resume Upload
-- Skills & Certifications
-- Portfolio & GitHub Links
-- Browse Jobs
-- Save Jobs
-- Apply for Jobs
-- Application Tracking
-- Notifications
-
-### 🏢 Recruiter
-
-- Recruiter Registration
-- Company Profile
-- Post Jobs
-- Manage Applicants
-- Candidate Search
-- Notifications
-
-### 🛡️ Admin
-
-- Recruiter Approval
-- User Management
-- Recruiter Management
-- Job Management
+Whether you're a student searching for your first internship or a recruiter looking for skilled candidates, Tamil Job Portal provides a seamless experience from profile creation to recruitment.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech
 
-| Layer | Technology |
-|--------|------------|
-| Frontend | React + TypeScript + Tailwind CSS |
-| Backend | FastAPI |
-| Database | PostgreSQL |
-| Authentication | JWT |
-| ORM | SQLAlchemy |
+```text
+Frontend   React + TypeScript + Tailwind CSS
+Backend    FastAPI
+Database   PostgreSQL
+ORM        SQLAlchemy
+Auth       JWT
+```
 
 ---
 
-## 📅 Project Status
+## Progress
 
-> 🚧 This project is currently under development.
-
-Upcoming milestones:
-
-- [ ] Repository Setup
-- [ ] Frontend Development
-- [ ] Backend APIs
 - [ ] Authentication
-- [ ] Database Design
-- [ ] Job Management
-- [ ] Recruiter Module
-- [ ] Admin Dashboard
-- [ ] Deployment
+- [ ] Candidate Profiles
+- [ ] Recruiter Dashboard
+- [ ] Job Listings
+- [ ] Applications
+- [ ] Notifications
+- [ ] Admin Panel
 
 ---
 
-## 🤝 Contributing
+## License
 
-Contributions, suggestions, and feedback are welcome. Feel free to open an issue or submit a pull request.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-<div align="center">
-
-⭐ **If you find this project interesting, consider starring the repository!**
-
-</div>
+MIT
+````
