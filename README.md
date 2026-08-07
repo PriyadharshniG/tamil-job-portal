@@ -1,56 +1,153 @@
+<div align="center">
 
-<p align="center">
-  <img src="./assets/banner.png" alt="Tamil Job Portal Banner" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&text=Tamil%20Job%20Portal&fontAlign=50&fontAlignY=38&fontSize=50&desc=Connecting%20Students,%20Recruiters%20and%20Employers&descAlign=50&descAlignY=58" width="100%" />
+
+<h3>A Modern Career Platform for Tamil Nadu</h3>
+
+<p>
+A full-stack job portal built to simplify hiring, internship discovery, and recruitment through a secure and scalable platform.
 </p>
 
-<h1 align="center">Tamil Job Portal</h1>
-
-<p align="center">
-Connecting students, recruiters, and opportunities across Tamil Nadu.
+<p>
+<img src="https://img.shields.io/badge/Status-🚧%20Under%20Development-blue?style=for-the-badge" />
+<img src="https://img.shields.io/github/license/YOUR_USERNAME/tamil-job-portal?style=for-the-badge" />
+<img src="https://img.shields.io/github/issues/YOUR_USERNAME/tamil-job-portal?style=for-the-badge" />
+<img src="https://img.shields.io/github/stars/YOUR_USERNAME/tamil-job-portal?style=for-the-badge" />
 </p>
 
-<p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/Status-Development-blue?style=flat-square"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=flat-square"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Database-PostgreSQL-336791?style=flat-square"></a>
+<p>
+<img src="https://skillicons.dev/icons?i=react,ts,tailwind,fastapi,postgresql,git,github,vscode" />
 </p>
+
+</div>
 
 ---
 
-## Overview
+# Overview
 
-Tamil Job Portal is a modern hiring platform designed to make finding jobs and hiring talent simple, fast, and reliable.
+Tamil Job Portal is a modern web application that connects **students**, **job seekers**, **recruiters**, and **employers** through a unified hiring platform.
 
-Whether you're a student searching for your first internship or a recruiter looking for skilled candidates, Tamil Job Portal provides a seamless experience from profile creation to recruitment.
+The goal is to make recruitment simple, transparent, and accessible while providing a professional experience for both candidates and recruiters.
+
+Whether you're searching for your first internship or hiring skilled talent, Tamil Job Portal aims to streamline the entire journey.
 
 ---
 
-## Tech
+# Features
 
-```text
-Frontend   React + TypeScript + Tailwind CSS
-Backend    FastAPI
-Database   PostgreSQL
-ORM        SQLAlchemy
-Auth       JWT
+### 👨‍🎓 Job Seekers
+
+- Create professional profiles
+- Upload resumes
+- Add projects & certifications
+- Search internships and jobs
+- Save jobs
+- Apply online
+- Track applications
+- Receive notifications
+
+### 🏢 Recruiters
+
+- Recruiter registration
+- Company profile
+- Post job openings
+- Manage applicants
+- Search candidates
+- View candidate profiles
+
+### 🛡 Administrator
+
+- Recruiter verification
+- User management
+- Recruiter management
+- Job moderation
+- Platform administration
+
+---
+
+# Tech Stack
+
+| Category | Technology |
+|----------|------------|
+| Frontend | React + TypeScript |
+| Styling | Tailwind CSS |
+| Backend | FastAPI |
+| ORM | SQLAlchemy |
+| Database | PostgreSQL |
+| Authentication | JWT |
+| Version Control | Git & GitHub |
+
+---
+
+
+# Screenshots
+
+Coming soon...
+
+---
+
+
+
+# Getting Started
+
+Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/tamil-job-portal.git
+```
+
+Move into the project
+
+```bash
+cd tamil-job-portal
+```
+
+Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Backend
+
+```bash
+cd backend
+
+python -m venv venv
+
+pip install -r requirements.txt
+
+uvicorn app.main:app --reload
 ```
 
 ---
 
-## Progress
+# Contributing
 
-- [ ] Authentication
-- [ ] Candidate Profiles
-- [ ] Recruiter Dashboard
-- [ ] Job Listings
-- [ ] Applications
-- [ ] Notifications
-- [ ] Admin Panel
+Contributions are welcome.
+
+If you'd like to improve Tamil Job Portal:
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push your branch
+5. Open a Pull Request
 
 ---
 
-## License
+# License
 
-MIT
-````
+Distributed under the MIT License.
+
+---
+
+<div align="center">
+
+### ⭐ Star this repository if you find it useful.
+
+Made with ❤️ using React, FastAPI and PostgreSQL.
+
+</div>
